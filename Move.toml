@@ -1,0 +1,16 @@
+[package]
+name = "referral_token"
+version = "1.0.0"
+authors = []
+
+[addresses]
+referral_token="0x9d61f4ff62026a23056df90de2f8ebdc70912be41cbe5db9df774919a8b338f2"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
